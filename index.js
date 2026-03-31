@@ -13,7 +13,7 @@ async function loadJoke() {
       jokeText.textContent = response.joke;
     }
   } catch (error) {
-    console.err(error);
+    console.error(error);
   }
 }
 
